@@ -1,0 +1,6 @@
+comparison,metric,value
+Leiden vs CellTypist,ARI,0.5333516142095746
+Leiden vs KMeans,ARI,0.6648399518429423
+Manual vs CellTypist,ARI,0.5445231799085062
+Leiden silhouette,Silhouette,0.20578213036060333
+KMeans silhouette,Silhouette,0.21573202311992645
