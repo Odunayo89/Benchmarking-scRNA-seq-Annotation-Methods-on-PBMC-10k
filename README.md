@@ -1,12 +1,12 @@
-## Benchmarking-scRNA-seq-Annotation-Methods-on-PBMC-10k
+### Benchmarking-scRNA-seq-Annotation-Methods-on-PBMC-10k
 
-#Objective
+##Objective
 Evaluate how clustering-based, marker-based, and automated annotation approaches compare in single-cell RNA-seq analysis.
 
-#Dataset
+##Dataset
 PBMC 10k from 10x Genomics
 
-#Workflow
+##Workflow
 QC and filtering
 Normalization and log transform
 PCA and UMAP
@@ -21,5 +21,5 @@ UMAP with manual labels
 UMAP with CellTypist labels
 Benchmark summary table
 
-#Why it matters
+##Why it matters
 This project demonstrates scRNA-seq preprocessing, annotation, clustering, and benchmarking workflows relevant to computational genomics and AI/ML applications in transcriptomics.
